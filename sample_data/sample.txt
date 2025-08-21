@@ -1,0 +1,26 @@
+This is a sample text file for testing the File Parser API.
+
+The API supports various file formats including:
+- CSV files (.csv)
+- Excel files (.xlsx, .xls)
+- Text files (.txt, .log)
+
+Features:
+1. File upload with progress tracking
+2. Asynchronous file parsing
+3. Real-time progress updates
+4. Complete CRUD operations
+5. Large file support (up to 50MB)
+
+This file contains multiple lines to test the line counting functionality.
+Each line should be properly counted and displayed in the parsed content.
+
+The API will return:
+- Total line count
+- File content (limited to first 10KB)
+- File type information
+- Processing status
+
+This demonstrates the text parsing capabilities of the File Parser API.
+
+
